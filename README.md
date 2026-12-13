@@ -53,15 +53,6 @@
 
 ---
 
-## 📊 GitHub Analytics  
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=blackdaisy2026-commits&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=blackdaisy2026-commits&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
 ## 🏆 Achievements  
 
 <p align="center">
