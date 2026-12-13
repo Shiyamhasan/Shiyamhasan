@@ -16,10 +16,9 @@
 ## 🧠 About Me  
 
 🚀 Building **real-world AI systems** that solve impactful problems  
-🤖 Specialized in **LLMs, NLP, and RAG architectures**  
-🏆 Hackathon Winner | **TN-iMPACT Top 5 Finalist**  
-☁️ Working with **AWS & Google Cloud**  
-💡 Founder @ **Axentus Software & Services**  
+🤖 Specialized in **LLMs, NLP, and RAG architectures**    
+☁️ Working with **AWS**  
+
 
 ---
 
@@ -42,23 +41,9 @@
 ## 🚀 Featured Projects  
 
 ### 🤖 AI Chatbot (LLM + NLP)  
-✔ Automated hostel management system  
-✔ Real-time intelligent response system  
+✔ AI-Powered Chatbot for MKCE Students
+✔ Employee Task Management System 
 ✔ Cloud deployment  
-
----
-
-### 🌾 AgriTrace TN  
-✔ Blockchain-based agricultural supply chain  
-✔ QR traceability system  
-🏆 **4th Place — TN-iMPACT (1000+ participants, 410+ teams)**  
-
----
-
-### 🏙️ Smart Infrastructure System  
-✔ AI + IoT monitoring  
-✔ Predictive alert system  
-✔ Real-time analytics dashboard  
 
 ---
 
@@ -107,7 +92,7 @@
 <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin">
 </a>
 
-<a href="https://dharshan-hariharan.vercel.app/">
+<a href="https://drive.google.com/file/d/1DxNQ71Ms3Vvz0BV1Y6-REYWtL6RmtNpe/view?usp=sharing">
 <img src="">
 </a>
 
